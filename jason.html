@@ -7,20 +7,62 @@
     <link rel="stylesheet" href="style.css"> <!-- Link para o CSS -->
 </head>
 <body>
-    <header>
-        <div class="container">
-            <h1>Sua Empresa</h1>
-            <p>A melhor solução para suas necessidades.</p>
-        </div>
+    <header class="header">
+    <h1 class="logo">Importados</h1>
+  </header>
+   
     </header>
+     <!-- Banner principal -->
+  <section class="hero">
+    <div class="hero-content">
+      <h2>BLACK FRIDAY 😱</h2>
+      <p class="subheadline">Os melhores descontos do país!</p>
+      <p class="descricao">
+        Prepare-se para a Black Friday da <strong>Importados</strong>!  
+        Produtos eletrônicos com descontos imperdíveis — escolha qual produto você quer ver em promoção!
+      </p>
+    </div>
+  </section>
+
+  <!-- Galeria de produtos -->
+  <section class="produtos">
+    <h2>Escolha o seu favorito 🔥</h2>
+    <div class="produtos-grid">
+      <div class="produto">
+        <img src="https://promotop.net/wp-content/uploads/2024/09/vale-a-pena-comprar-os-novos-iphones-de-2024-confira-todos-os-modelos-lancados-788x788.jpeg" alt="iPhone">
+        <h3>Iphone</h3>
+        <p>Modelos novos com até 40% de desconto.</p>
+      </div>
+
+      <div class="produto">
+        <img src="https://t2.tudocdn.net/601896?w=1920">
+        <h3>Fones de Ouvido</h3>
+        <p>Bluetooth, com cancelamento de ruído e som de alta qualidade.</p>
+      </div>
+
+      <div class="produto">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=600&q=80" alt="Notebook">
+        <h3>Notebooks</h3>
+        <p>Perfeitos para trabalhar, estudar e jogar.</p>
+      </div>
+
+      <div class="produto">
+        <img src="https://img.odcdn.com.br/wp-content/uploads/2025/01/Destaque-Acessorios-para-celular-02-de-janeiro-1920x1080.jpg" alt="Acessórios de celular">
+        <h3>Acessórios</h3>
+        <p>Capinhas, carregadores, suportes e muito mais.</p>
+      </div>
+    </div>
+  </section>
 
     <main>
-        <div class="container">
-            <section class="hero">
-                <h2>Alcance Novos Patamares com Nosso Produto</h2>
-                <p>Inscreva-se agora para uma avaliação gratuita e veja a diferença!</p>
-                <a href="#formulario" class="cta-button">Quero Testar!</a>
-            </section>
+        <section class="hero">
+    <h2>BLACK FRIDAY 😱</h2>
+    <p class="subheadline">Fique ligada(o) na única promoção que faço no ano!<br>Vai valer a pena esperar por isso!</p>
+    <p class="descricao">
+      Estou fazendo uma <strong>pesquisa</strong> para ver qual o produto devo colocar em promoção no dia 23 de novembro na Black Friday.
+      Ajude-me a escolher!
+    </p>
+    <h3>Qual o produto você quer ver na Black Friday para aproveitar a única promoção do ano?</h3>
 
             <section id="formulario" class="form-section">
                 <h3>Cadastro Rápido</h3>
@@ -29,12 +71,26 @@
                     <input type="text" id="name" required>
                     <label for="email">E-mail:</label>
                     <input type="email" id="email" required>
-                    <button type="submit">Enviar</button>
+                    <label for="Telefone" >Telefone:</label>
+                    <input type="Telefone" id="Telefone" required>
+
+        <label>Escolha um único produto*</label>
+        <div class="radio-group">
+          <label><input type="radio" name="produto" value="celular" required> Iphone</label>
+          <label><input type="radio" name="produto" value="fones"> Earphone </label>
+          <label><input type="radio" name="produto" value="PC"> Notebooks</label>
+          <label><input type="radio" name="produto" value="acessórios"> Acessórios de celular</label>
+        <button type="submit">Enviar</button>
+        <p class="disclaimer">
+          Prometemos não utilizar suas informações de contato para enviar qualquer tipo de SPAM.
+        </p>
                 </form>
                 <p id="formMessage"></p>
             </section>
         </div>
-    </main>
+        
+
+        
       <footer>
         <div class="container">
             <p>&copy; 2025 Sua Empresa. Todos os direitos reservados.</p>
